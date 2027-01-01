@@ -56,9 +56,10 @@ I'm a software engineer from Hyderabad, India, with a background in Artificial I
 | **[Sales Forecasting](https://github.com/javatcoding1/sales-forcasting)** | Time-series forecasting | R |
 | **[Helixque](https://github.com/HXQLabs)** | Professional networking platform | Next.js, WebRTC, Redis, PostgreSQL |
 
-## <img src="https://api.iconify.design/octicon/book-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> Publication
+## <img src="https://api.iconify.design/octicon/book-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> Publications
 
-**Analysis of Cryptocurrency Prices Using Federated Learning and ARIMA Model** (Springer)
+- **Analysis of Cryptocurrency Prices Using Federated Learning and ARIMA Model** (Springer)
+- **[Enhancing MRI Tumor Detection: A Survey on Image Upscaling, GAN Based Data Augmentation and Federated Learning in Convolutional Neural Networks](https://link.springer.com/chapter/10.1007/978-3-032-06671-8_32)** (Springer, Lecture Notes in Networks and Systems, vol. 1648)
 
 ## <img src="https://api.iconify.design/octicon/star-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> Hacktoberfest Badges
 
