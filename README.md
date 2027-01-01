@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif"  alt="Coding animation"/>
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="500" alt="Coding animation"/>
 </div>
 
 # Hi, I'm E Jayanth Madhav
@@ -60,7 +60,7 @@ I'm a software engineer from Hyderabad, India, with a background in Artificial I
 
 **Analysis of Cryptocurrency Prices Using Federated Learning and ARIMA Model** (Springer)
 
-## <img src="https://api.iconify.design/octicon/star-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> Hacktoberfest Badges 2025
+## <img src="https://api.iconify.design/octicon/star-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> Hacktoberfest Badges
 
 <div align="center">
 
