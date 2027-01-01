@@ -60,6 +60,25 @@ I'm a software engineer from Hyderabad, India, with a background in Artificial I
 
 **Analysis of Cryptocurrency Prices Using Federated Learning and ARIMA Model** (Springer)
 
+## <img src="https://api.iconify.design/octicon/star-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> Hacktoberfest Badges 2025
+
+<div align="center">
+
+<p>
+<a href="https://www.holopin.io/userbadge/cmgmdqtxw001zib04y7lmxux9"><img src="https://assets.holopin.io/hf2025levels/lvl5-astronaut.webp" width="90" alt="Hacktoberfest 2025: Supercontributor" title="Hacktoberfest 2025: Supercontributor"/></a>
+<a href="https://www.holopin.io/userbadge/cmgmdqgz10049l704m5jabenq"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbWY2NmlrajQwMDAwaWUwNG8xaGRsZGF1IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" width="90" alt="Hacktoberfest 2025: Tree Planted" title="Hacktoberfest 2025: Tree Planted"/></a>
+</p>
+
+<p>
+<a href="https://www.holopin.io/userbadge/cmg7kw6pd003xjp04mzydl021"><img src="https://assets.holopin.io/hf2025levels/lvl0-astronaut.webp" width="90" alt="Hacktoberfest 2025: Level 0 Registered" title="Hacktoberfest 2025: Level 0 Registered"/></a>
+<a href="https://www.holopin.io/userbadge/cmghz1vmy00dlju04h6wd32ay"><img src="https://assets.holopin.io/hf2025levels/lvl1-astronaut.webp" width="90" alt="Hacktoberfest 2025: Level 1" title="Hacktoberfest 2025: Level 1"/></a>
+<a href="https://www.holopin.io/userbadge/cmgisf2tc004jju043szpxs2h"><img src="https://assets.holopin.io/hf2025levels/lvl2-astronaut.webp" width="90" alt="Hacktoberfest 2025: Level 2" title="Hacktoberfest 2025: Level 2"/></a>
+<a href="https://www.holopin.io/userbadge/cmgl79d1400axkz04azaqexym"><img src="https://assets.holopin.io/hf2025levels/lvl3-astronaut.webp" width="90" alt="Hacktoberfest 2025: Level 3" title="Hacktoberfest 2025: Level 3"/></a>
+<a href="https://www.holopin.io/userbadge/cmgm8ip4b001tld04omzmv6c6"><img src="https://assets.holopin.io/hf2025levels/lvl4-astronaut.webp" width="90" alt="Hacktoberfest 2025: Level 4" title="Hacktoberfest 2025: Level 4"/></a>
+</p>
+
+</div>
+
 ## <img src="https://api.iconify.design/octicon/graph-16.svg?color=%2337BCF6" width="20" height="20" align="absmiddle" alt=""/> GitHub Stats
 
 <div align="center">
