@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./coding.gif" width="360" alt="Developer typing on a laptop"/>
+<img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="360" alt="Developer typing on a laptop"/>
 </div>
 
 # Hi, I'm E Jayanth Madhav
